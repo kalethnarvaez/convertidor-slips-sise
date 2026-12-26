@@ -3,3 +3,5 @@ pymupdf
 google-genai
 python-docx
 pillow
+pandas
+openpyxl
